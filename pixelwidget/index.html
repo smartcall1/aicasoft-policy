@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>픽셀날씨 (DitherSky) 개인정보처리방침 / Privacy Policy</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+<h1>픽셀날씨 / DitherSky</h1>
+<p class="sub">개인정보처리방침 / Privacy policy<br>시행일 / Effective 2026-12-26</p>
+</header>
+<main>
+<p><a href="#ko">한국어</a> | <a href="#en">English</a></p>
+<div id="ko" lang="ko">
+<h2 class="lang-title">개인정보처리방침</h2>
+<p>픽셀날씨(영문 표시명 DitherSky, Play 표시명 픽셀날씨 - 디더링 풍경 날씨 위젯 / DitherSky: Pixel Weather, Android 패키지 kr.aicasoft.pixelwidget, 이하 &quot;앱&quot;)은 회원가입이나 자체 서버가 없으며, 이름·이메일·연락처 같은 개인정보를 직접 받거나 서버에 저장하지 않아요. 앱에는 자체 분석 SDK가 없어요. 실제 날씨와 낮·노을·밤 시간대에 맞춰 움직이는 도트 풍경 홈 화면 위젯(2×2·4×2·4×3) 앱이며, 저장 도시와 설정·날씨 캐시는 이 기기 안에서만 처리·저장돼요.</p>
+<section>
+<h2>날씨 조회·도시 검색(Open-Meteo) 및 선택 위치 권한</h2>
+<p>실시간 기상 예보와 일출·일몰 시각을 가져오기 위해 사용자가 선택한 도시의 좌표(위도·경도) 또는 사용자가 &quot;현재 위치로 찾기&quot;를 직접 눌렀을 때 얻은 대략적인 위치(위도·경도)만 Open-Meteo 기상 API(api.open-meteo.com)로 HTTPS 암호화 전송해요. 홈 화면 위젯을 추가해 두면 백그라운드 주기 갱신(WorkManager)이 저장된 도시 좌표로 같은 API에서 예보를 새로 받아 위젯을 업데이트해요.</p>
+<p>사용자가 도시를 검색하면 입력한 검색어와 표시 언어(ko·en)만 Open-Meteo 지오코딩 API(geocoding-api.open-meteo.com)로 전송해 도시 목록·좌표·시간대를 조회해요. Open-Meteo 요청에는 사용자 식별자나 계정 정보를 포함하지 않아요.</p>
+<p>대략적 위치 권한(ACCESS_COARSE_LOCATION)은 &quot;현재 위치로 찾기&quot; 버튼을 직접 누를 때만 요청하며, 정밀 위치(ACCESS_FINE_LOCATION)와 백그라운드 위치(ACCESS_BACKGROUND_LOCATION)는 선언·요청하지 않아요. 위치 권한을 거부해도 도시 검색으로 모든 기능을 그대로 이용할 수 있어요.</p>
+</section>
+<section>
+<h2 id="device-only">기기 안에서만 쓰는 정보</h2>
+<dl class="contact">
+<dt>폰에 저장하는 것</dt><dd>저장한 도시 목록과 활성 도시, 날씨 캐시(localStorage 및 위젯 동기화용 SharedPreferences), 앱 설정(언어·온도 단위·배경/유리 테마·위젯 갱신 주기·아침 날씨 알림 설정), 선택형 보상형 광고로 해금한 항목 만료 시각, 전면 광고 간격과 광고 동의 확인 상태, 인앱 평점 요청 횟수·시각, 광고 제거 구매 확인 캐시는 이 기기 안에만 저장돼요. 자체 서버로 보내지 않으며 자동 백업(allowBackup=false)에도 포함하지 않아요.</dd>
+<dt>앱 안 자료와 외부 연결</dt><dd>글꼴·이미지·픽셀 풍경 리소스와 오픈소스 라이선스 문서는 앱 안에 들어 있는 파일을 읽어요. 외부 통신은 날씨·도시 검색(Open-Meteo), 광고·동의(Google AdMob·UMP), 결제 확인(Google Play) 용도로만 이루어져요. 설정의 &quot;문의&quot;를 사용자가 누를 때만 기기 메일 앱이 열려요.</dd>
+<dt>권한</dt><dd>인터넷·네트워크 상태 확인(INTERNET·ACCESS_NETWORK_STATE, 날씨 조회·광고·결제 확인용), 선택형 대략적 위치(ACCESS_COARSE_LOCATION, &quot;현재 위치로 찾기&quot;를 누를 때만 요청), 선택형 알림(POST_NOTIFICATIONS, Android 13 이상에서 설정의 아침 날씨 요약/위젯 업데이트 알림 토글을 처음 켤 때만 요청하며 거부해도 위젯은 정상 갱신), 광고 ID와 Android 광고 서비스(Google AdMob 광고·성과 측정·UMP 동의), Google Play 결제(광고 제거 구매), 그리고 광고·결제·인앱 리뷰 라이브러리가 쓰는 시스템 권한을 써요. 카메라·마이크·정밀 위치·백그라운드 위치·연락처·외부 저장소 권한은 쓰지 않아요.</dd>
+<dt>삭제</dt><dd>앱을 지우면 기기 안 저장 도시·날씨 캐시·설정값·위젯 데이터·캐시가 함께 지워져요.</dd>
+</dl>
+</section>
+<section>
+<h2>광고(Google AdMob)</h2>
+<p>앱은 무료 제공을 위해 Google AdMob 광고(배너·전면·선택형 보상형)를 표시해요. 홈 화면 위젯 내부에는 광고를 표시하지 않아요. 광고 제공 과정에서 Google이 광고 ID, 기기 정보, 대략적인 위치(IP 기반), 앱 상호작용, 진단 정보를 수집·이용할 수 있어요. 유럽경제지역(EEA)·영국 등 광고 동의가 필요한 지역의 사용자에게는 처음 실행할 때 UMP로 동의를 구하며, 설정의 &quot;광고 개인정보 옵션&quot;에서 언제든 바꿀 수 있어요. 기기 설정에서 광고 ID를 재설정하거나 맞춤 광고를 끌 수도 있어요. 동의를 거부하거나 확인에 실패하면 앱은 광고를 요청하지 않아요.</p>
+</section>
+<section>
+<h2>개인정보의 국외 이전</h2>
+<p>광고를 위해 아래 정보가 국외(미국 Google LLC)로 이전돼요. 거부하려면 기기 설정에서 광고 ID를 재설정·삭제하거나 앱을 삭제하면 돼요.</p>
+<h3>광고(Google AdMob)</h3>
+<dl class="contact">
+<dt>이전되는 항목</dt><dd>광고 ID, IP 주소, 기기 정보(기종·운영체제·언어 등), 광고 노출·클릭 기록 (앱에 입력한 내용은 이전하지 않아요)</dd>
+<dt>이전 국가·시기·방법</dt><dd>미국(Google 서버가 있는 다른 나라로 옮겨질 수 있어요). 앱을 쓰는 동안 광고를 요청할 때마다 암호화된 네트워크로 전송</dd>
+<dt>이전받는 자</dt><dd>Google LLC (1600 Amphitheatre Parkway, Mountain View, California 94043, USA). Google 개인정보 문의: https://policies.google.com/privacy. 앱 관련 문의는 개인정보 보호책임자(support@aicasoft.app)</dd>
+<dt>이용 목적·보유 기간</dt><dd>광고 표시, 광고 성과 측정, 부정 클릭 방지. 보유 기간은 Google의 보관 정책을 따라요</dd>
+<dt>거부 방법과 효과</dt><dd>기기 설정에서 광고 ID를 재설정·삭제하거나 맞춤 광고를 끌 수 있고, 앱을 삭제하면 더 이상 보내지 않아요. 유럽경제지역(EEA)·영국 사용자는 처음 실행할 때 광고 동의를 묻고 설정의 '광고 개인정보 옵션'에서 바꿀 수 있어요. 거부해도 앱 기능은 그대로 쓸 수 있고, 광고가 뜨지 않거나 맞춤이 아닌 일반 광고가 뜰 수 있어요.</dd>
+</dl>
+</section>
+<section>
+<h2>보관 기간과 삭제</h2>
+<p>앱이 기기에 저장하는 설정값·저장 도시·날씨 캐시는 앱을 삭제하면 함께 지워지며 자동 백업에 포함하지 않아요. Google로 전송된 광고 데이터는 Google의 보관 정책을 따라요. 앱을 삭제하면 더 이상 보내지 않아요(광고는 기기 설정의 광고 ID 재설정·삭제로도 연결을 끊을 수 있어요). 이미 보낸 데이터의 삭제 요청은 아래 문의처로 보내 주세요.</p>
+</section>
+<section>
+<h2>이용 연령</h2>
+<p>앱은 만 13세 미만 어린이를 대상으로 하지 않으며, 어린이 정보를 의도적으로 수집하지 않아요.</p>
+</section>
+<section>
+<h2>인앱 결제</h2>
+<p>광고 제거(remove_ads, 한 번 구매) 결제는 Google Play가 처리하며, 앱은 결제 수단 정보를 받지 않아요. 앱은 구매했는지 여부만 Google Play에 확인해 이 기기에 저장해요.</p>
+</section>
+<section>
+<h2>제3자 처리방침</h2>
+<p>Google 개인정보처리방침: https://policies.google.com/privacy</p>
+</section>
+<section>
+<h2>문의</h2>
+<p>개인정보처리자: 더퍼스트타이탄 (서비스명 AICA SOFT)</p>
+<p>개인정보 보호책임자·문의 담당: 더퍼스트타이탄 개인정보 담당</p>
+<p><a href="mailto:support@aicasoft.app">support@aicasoft.app</a></p>
+<p>공개 주소: https://smartcall1.github.io/aicasoft-policy/pixelwidget/</p>
+<p>시행일: 2026-12-26</p>
+</section>
+</div>
+<hr>
+<div id="en" lang="en">
+<h2 class="lang-title">Privacy Policy</h2>
+<p>DitherSky (Korean name 픽셀날씨, Play title DitherSky: Pixel Weather / 픽셀날씨 - 디더링 풍경 날씨 위젯, Android package kr.aicasoft.pixelwidget, the &quot;App&quot;) has no user accounts or developer servers, and does not directly collect personal information such as your name, email or contact details. The App has no analytics SDK. It is a home screen weather widget app (2×2, 4×2, 4×3) showing a looping pixel scene synchronized with real weather and time of day; your saved cities, preferences and weather cache are stored only on this device.</p>
+<section>
+<h2>Weather lookup, city search (Open-Meteo) &amp; optional location</h2>
+<p>To fetch live forecasts and sunrise/sunset times, only the latitude and longitude coordinates of your selected city (or your approximate location when you tap &quot;Use approximate location&quot;) are sent over HTTPS to the Open-Meteo weather API (api.open-meteo.com). When a home screen widget is placed, a periodic WorkManager job refreshes the forecast from api.open-meteo.com using the saved city coordinates.</p>
+<p>When you search for a city, only your search query and display language (ko or en) are sent over HTTPS to the Open-Meteo geocoding API (geocoding-api.open-meteo.com) to retrieve matching cities, coordinates and time zones. No user identifiers or account details are sent to Open-Meteo.</p>
+<p>Approximate location permission (ACCESS_COARSE_LOCATION) is requested only when you tap &quot;Use approximate location&quot;. Precise location (ACCESS_FINE_LOCATION) and background location (ACCESS_BACKGROUND_LOCATION) are never declared or requested. You can use all features through city search if location access is declined.</p>
+</section>
+<section>
+<h2 id="device-only-en">Information used only on your device</h2>
+<dl class="contact">
+<dt>Stored on your phone</dt><dd>Saved cities, active city, weather caches (localStorage and SharedPreferences for widget sync), app settings (language, temperature unit, biome/glass theme, refresh interval and morning summary notification preference), expiry timestamps for optional rewarded-ad unlocks, interstitial ad interval and ad consent check state, in-app review prompt counters, and the ad-removal purchase verification cache are stored only on this device. They are not sent to a developer server and are excluded from automatic backup (allowBackup=false).</dd>
+<dt>Bundled data and external links</dt><dd>Fonts, images, pixel scene resources and open-source license texts are read from files bundled inside the App. Network requests are made only for weather and city search (Open-Meteo), ads and consent (Google AdMob and UMP), and purchase verification (Google Play). Your mail app opens only when you tap Contact in Settings.</dd>
+<dt>Permissions</dt><dd>The App uses Internet and network-state access (INTERNET and ACCESS_NETWORK_STATE, for weather lookup, ads and purchase verification), optional approximate location (ACCESS_COARSE_LOCATION, requested only when you tap &quot;Use approximate location&quot;), optional notifications (POST_NOTIFICATIONS, requested on Android 13+ only when you first enable the morning weather summary/widget update notification toggle; declining does not affect widget refreshes), the advertising ID and Android ad services (Google AdMob ads, ad measurement and UMP consent), Google Play Billing (the ad-removal purchase), and system permissions required by the ad, billing and in-app review libraries. It does not use camera, microphone, precise location, background location, contacts or external storage permissions.</dd>
+<dt>Deletion</dt><dd>Uninstalling the App deletes the saved cities, weather cache, settings, widget data and cache stored on this device.</dd>
+</dl>
+</section>
+<section>
+<h2>Ads (Google AdMob)</h2>
+<p>The App shows Google AdMob ads (banner, interstitial and optional user-initiated rewarded ads) to stay free. No ads are shown inside home screen widgets. Google may collect your advertising ID, device information, approximate location (from IP address), ad interactions and diagnostics. Users in the EEA, UK and other regions where ad consent is required are asked for consent via UMP on first launch and can change it in Settings under &quot;Ad privacy choices&quot; (Korean: &quot;광고 개인정보 옵션&quot;). You can reset your advertising ID or turn off personalized ads in your device settings. If consent is declined or cannot be confirmed, the App does not request ads.</p>
+</section>
+<section>
+<h2>Transfer abroad</h2>
+<p>For ads, the following information is transferred abroad (to Google LLC in the United States). To refuse, reset or delete your advertising ID in your device settings, or uninstall the App.</p>
+<h3>Ads (Google AdMob)</h3>
+<dl class="contact">
+<dt>Items transferred</dt><dd>Advertising ID, IP address, device information (model, operating system, language, etc.), and ad impression/click records (nothing you enter in the App is transferred)</dd>
+<dt>Countries, timing and method of transfer</dt><dd>The United States (and possibly other countries where Google operates servers). Sent over encrypted connections each time an ad is requested while you use the App</dd>
+<dt>Recipient</dt><dd>Google LLC (1600 Amphitheatre Parkway, Mountain View, California 94043, USA). Google privacy inquiries: https://policies.google.com/privacy. App-related inquiries: the Privacy Officer (support@aicasoft.app)</dd>
+<dt>Purpose and retention period</dt><dd>Ad display, ad performance measurement and click-fraud prevention. The retention period follows Google's retention policy</dd>
+<dt>How to refuse and its effect</dt><dd>You can reset or delete your advertising ID or turn off personalized ads in your device settings, and uninstalling the App stops further transfers. Users in the EEA, UK and other regions where ad consent is required are asked for consent on first launch and can change it in Settings under &quot;Ad privacy choices&quot; (Korean: &quot;광고 개인정보 옵션&quot;). Declining does not affect the App's features: if ad consent is declined, ads are not requested; if personalized ads are turned off in device settings, non-personalized ads may be shown.</dd>
+</dl>
+</section>
+<section>
+<h2>Storage and deletion</h2>
+<p>Saved cities, weather cache, settings and cache stored on your device are deleted when you uninstall the App and are not included in automatic backup. Data already sent to Google is subject to Google's retention policy. Uninstalling the App stops further transfers (you can also break the link by resetting or deleting your advertising ID in your device settings). To request deletion of data already sent, use the contact below.</p>
+</section>
+<section>
+<h2>Age</h2>
+<p>The App is not directed to children under 13 and does not knowingly collect children's information.</p>
+</section>
+<section>
+<h2>In-app purchase</h2>
+<p>The ad-removal purchase (remove_ads, one-time) is processed by Google Play; the App does not receive your payment details. The App only checks with Google Play whether you own the purchase and stores that on this device.</p>
+</section>
+<section>
+<h2>Third-party policy</h2>
+<p>Google Privacy Policy: https://policies.google.com/privacy</p>
+</section>
+<section>
+<h2>Contact</h2>
+<p>Operator: The First Titan (service: AICA SOFT)</p>
+<p>Privacy Officer, The First Titan</p>
+<p><a href="mailto:support@aicasoft.app">support@aicasoft.app</a></p>
+<p>URL: https://smartcall1.github.io/aicasoft-policy/pixelwidget/</p>
+<p>Effective: 2026-12-26</p>
+</section>
+</div>
+</main>
+<footer><p>더퍼스트타이탄 (서비스명 AICA SOFT)</p></footer>
+</body>
+</html>
